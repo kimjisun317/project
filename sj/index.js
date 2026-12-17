@@ -1,5 +1,6 @@
 
 $(document).ready(function() {
+	portfolioSlide();
 	var $body = $("body");
 	if($body.outerWidth() > 1024){
 		mainWheel();
@@ -7,6 +8,40 @@ $(document).ready(function() {
 	}	
 });
 
+
+
+// 포트폴리오 슬라이드
+function portfolioSlide(){
+	var slide = new Swiper('.portfolio_list', {
+		slidesPerView: 1,
+		spaceBetween: '2%', //breakpoints 안에서는 % 사용불가(px로 처리됨)
+		watchSlidesVisibility: true,
+		navigation: {
+			prevEl: '.portfolio_list .swiper-button-prev',
+			nextEl: '.portfolio_list .swiper-button-next'
+		},
+		breakpoints: {
+			581: { //index.css 580px 분기와 동일
+				slidesPerView: 3
+			}
+		},
+		a11y: {
+			prevSlideMessage: '이전 포트폴리오',
+			nextSlideMessage: '다음 포트폴리오',
+			firstSlideMessage: '첫번째 포트폴리오입니다',
+			lastSlideMessage: '마지막 포트폴리오입니다'
+		}
+	});
+
+	// 키보드(Tab)로 화면 밖 슬라이드에 포커스가 가면 해당 슬라이드로 이동
+	$('.portfolio_list').on('focusin', 'li', function(){
+		if(!$(this).hasClass('swiper-slide-visible')){
+			slide.slideTo($(this).index());
+		}
+	}).on('scroll', function(){
+		this.scrollLeft = 0;
+	});
+}
 
 
 // 메인높이값세팅
@@ -36,6 +71,20 @@ function mainWheel(){
 	depth1.each(function(index){
 		$(this).css('zIndex',''+(total-index)+'')
 	})
+
+	// WORK 목록 스크롤 중에는 장면전환 막기 (목록의 맨 위/아래에서 다시 휠하면 장면전환)
+	var listTime = 0;
+	$('.work_list dl').on('wheel', function(event){
+		var deltaY = event.originalEvent.deltaY;
+		var max = this.scrollHeight - this.clientHeight;
+		var canScroll = deltaY > 0 ? this.scrollTop < max - 1 : this.scrollTop > 0;
+		var now = new Date().getTime();
+
+		if(max > 0 && (canScroll || now - listTime < 300)){
+			listTime = now;
+			event.stopPropagation();
+		}
+	});
 
 	fullPage();
 	function fullPage(){//mousewheel

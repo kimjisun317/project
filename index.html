@@ -7,7 +7,8 @@
 	<meta name="Keywords" content="김지선 포트폴리오">
 	<meta name="description" content="김지선 포트폴리오">
 	<meta name="og:description" content="김지선 포트폴리오">
-	<meta name="viewport" content="user-scalable=yes,initial-scale=1.0,maximum-scale=10.0,minimum-scale=1.0,width=device-width">
+	<meta name="viewport"
+		content="user-scalable=yes,initial-scale=1.0,maximum-scale=10.0,minimum-scale=1.0,width=device-width">
 	<title>김지선 포트폴리오 - KIMJISUN PORTFOLIO</title>
 
 	<meta http-equiv="Content-Script-Type" content="text/javascript">
@@ -16,9 +17,11 @@
 
 	<script type="text/javascript" src="sj/jquery-1.12.4.min.js"></script>
 	<script type="text/javascript" src="sj/jquery-ui.min.js"></script>
+	<script type="text/javascript" src="sj/jquery.swiper.min.js"></script>
 	<script type="text/javascript" src="sj/index.js"></script>
 
 	<link rel="stylesheet" type="text/css" href="ssc/common.css">
+	<link rel="stylesheet" type="text/css" href="ssc/jquery.swiper.min.css">
 	<link rel="stylesheet" href="ssc/index.css">
 	<link href="https://fonts.googleapis.com/css?family=Noto+Sans+KR&display=swap" rel="stylesheet">
 
@@ -31,7 +34,7 @@
 			<dt>바로가기</dt>
 			<dd><a href="#container">본문영역 바로가기</a></dd>
 		</dl> -->
-		
+
 		<!-- header_S -->
 		<header id="header">
 			<h1><span>KIMJISUN <br />PORTFOLIO</span></h1>
@@ -41,10 +44,10 @@
 				<ul>
 					<li><a href="#scene1">PORTFOLIO</a></li>
 					<li><a href="#scene2">ABOUT ME</a></li>
-					<li><a href="#scene3">WORK</a></li>	
+					<li><a href="#scene3">WORK</a></li>
 				</ul>
 			</nav>
-			
+
 		</header>
 		<!-- header_E -->
 
@@ -52,153 +55,255 @@
 
 
 		<section id="container">
-				<article class="index">
-					<!-- ind -->
-					<div class="ind">
-						<span class="active"></span>
-						<span></span>
-						<span></span>
-					</div>
-					<!-- ind_E -->
-					<ul class="idx_content">
-						<li id="scene1" class="section active">
-							<div class="section_wrap">
-								<div class="content">
-									<h2>PORTFOLIO</h2>
-									<p class="h2_text">Lets briefly summarize our current portfolio.<span class="bullet"></span></p>
-									<div class="portfolio_list">
-									<ul>
-										<li><a href="https://www.bookdonga.com/main.donga" target="_blank" title="새창열림"><img src="./gmi/2021_img01.png" alt="동아출판" /><span>동아출판</span>PC, Mobile</a></li><li><a href="https://www.oround.com/" target="_blank" title="새창열림"><img src="./gmi/2021_img02.png" alt="오라운드" /><span>스냅스 : 오라운드</span>반응형</a></li><li><a href="https://lib.gjcity.go.kr/" target="_blank" title="새창열림"><img src="./gmi/2021_img03.png" alt="광주시립중앙도서관" /><span>광주시립중앙도서관</span>반응형</a></li>
+			<article class="index">
+				<!-- ind -->
+				<div class="ind">
+					<span class="active"></span>
+					<span></span>
+					<span></span>
+				</div>
+				<!-- ind_E -->
+				<ul class="idx_content">
+					<li id="scene1" class="section active">
+						<div class="section_wrap">
+							<div class="content">
+								<h2>PORTFOLIO</h2>
+								<p class="h2_text">Lets briefly summarize our current portfolio.<span
+										class="bullet"></span></p>
+								<div class="portfolio_list swiper-container">
+									<ul class="swiper-wrapper">
+										<li class="swiper-slide">
+											<a href="https://www.gimmyoung.com/" target="_blank" title="새창열림">
+												<img src="./gmi/img01.png" alt="김영사" />
+												<span>김영사출판</span>반응형
+											</a>
+										</li>
+										<li class="swiper-slide">
+											<a href="https://www.dopco.co.kr/" target="_blank" title="새창열림">
+												<img src="./gmi/img02.png" alt="대한송유관공사" />
+												<span>대한송유관공사</span>반응형
+											</a>
+										</li>
+										<li class="swiper-slide">
+											<a href="https://lib.gjcity.go.kr/" target="_blank" title="새창열림">
+												<img src="./gmi/img03.png" alt="광주시립중앙도서관" /><span>광주시립중앙도서관</span>반응형
+											</a>
+										</li>
+										<li class="swiper-slide">
+											<a href="https://cpa.fss.or.kr/cpa/main/main.do?menuNo=1200000"
+												target="_blank" title="새창열림">
+												<img src="./gmi/img06.png" alt="금융감독원 공인회계사시험" />
+												<span>금융감독원 공인회계사시험</span>반응형, 웹접근성 인증마크 획득
+											</a>
+										</li>
+										<li class="swiper-slide">
+											<a href="https://www.bookdonga.com/main.donga" target="_blank" title="새창열림">
+												<img src="./gmi/img04.png" alt="동아출판" />
+												<span>동아출판</span>PC·모바일 별도 구축
+											</a>
+										</li>
+										<li class="swiper-slide">
+											<img src="./gmi/img05.png" alt="2027 충청 유니버시아드 대회" />
+											<span>2027 충청 유니버시아드 대회(오픈 예정)</span>반응형, 웹 접근성 기준 구현 및 감리 점검 완료
+										</li>
 									</ul>
-									</div>
-									<div class="icon_wheel">
-										<span class="icon_wheel_center"></span>
-									</div>
+									<div class="swiper-button-prev"></div>
+									<div class="swiper-button-next"></div>
 								</div>
-								<figure class="visual_bg"></figure>
+								<div class="icon_wheel">
+									<span class="icon_wheel_center"></span>
+								</div>
 							</div>
-						</li>
-						<li id="scene2" class="section">
-							<div class="section_wrap">
-								<div class="content">
-									<h2>ABOUT ME</h2>
-									<p class="h2_text">Thank you for visiting my website.<span class="bullet"></span></p>
-									<div class="profile">
-										<ul>
-											<li>
-												<dl>
-													<dt><span>KIMJISUN</span>김지선. 1989.</dt>
-													<dd>웹퍼블리셔 경력(5년차)<br>수원여자대학 시각디자인과 졸업<br>kimjisun317@naver.com</dd>
-												</dl>
-											</li>
-											<li>
-												<dl>
-													<dt><span>CAREER</span>웹에이전시 근무 이력</dt>
-													<dd>넷플러스 2016. 10. 10 ~ 2019. 03. 22<br />
-														유토퍼스 2020. 04. 01 ~ 재직중</dd>
-												</dl>
-											</li>
-											<li><dl>
+							<figure class="visual_bg"></figure>
+						</div>
+					</li>
+					<li id="scene2" class="section">
+						<div class="section_wrap">
+							<div class="content">
+								<h2>ABOUT ME</h2>
+								<p class="h2_text">Thank you for visiting my website.<span class="bullet"></span></p>
+								<div class="profile">
+									<ul>
+										<li>
+											<dl>
+												<dt><span>KIMJISUN</span>김지선. 1989.</dt>
+												<dd>웹퍼블리셔 경력(9년차)<br>수원여자대학 시각디자인과 졸업<br>kimjisun317@naver.com</dd>
+											</dl>
+										</li>
+										<li>
+											<dl>
+												<dt><span>CAREER</span>웹에이전시 근무 이력</dt>
+												<dd>넷플러스 2016. 10. 10 ~ 2019. 03. 22<br />
+													유토퍼스 2020. 04. 01 ~ 2026. 12. 31</dd>
+											</dl>
+										</li>
+										<li>
+											<dl>
 												<dt><span>WORK</span>웹에이전시 주 업무</dt>
-												<dd>신규·개편 홈페이지 코딩<br />
-													pc, 모바일웹 코딩<br />
-													반응형 코딩
+												<dd>웹사이트 구축·개편·고도화<br />
+													운영 유지보수
 												</dd>
-											</dl></li>
-											<li><dl>
-												<dt><span>CONSTRUCT</span>구축·개편 홈페이지</dt>
+											</dl>
+										</li>
+										<li>
+											<dl>
+												<dt><span>CONSTRUCT</span>대표 구축·개편 프로젝트</dt>
 												<dd>
-													스냅스 - 오라운드 구축<br />
-													동아출판 개편<br />
-													대명아임레디 버킷마켓 구축<br />
-													광주시립중앙도서관 개편
+													2027 충청 유니버시아드대회(오픈 예정)<br />
+													삼성전자 DS부문 상생협력포털 고도화<br />
+													<!-- 한국송유관공사 구축<br /> -->
+													<!-- 김영사출판그룹 구축<br /> -->
+													동아출판사<br />
+													광주시립중앙도서관<br />
 												</dd>
-											</dl></li>
-										</ul>
-										<ul>
-											<li><dl>
+											</dl>
+										</li>
+									</ul>
+									<ul>
+										<li>
+											<dl>
 												<dt><span>SKILL</span>기술</dt>
-												<dd>html, css, sass, jquery, javascript<br>
+												<dd>HTML5, CSS3, SASS, jQuery, JavaScript, Quasar(Vue3), 인터랙티브 모션<br>
 													반응형·적응형 코딩/웹표준 코딩<br>
 													웹접근성 인증마크 획득
 												</dd>
-											</dl></li>
-											<li><dl>
-													<dt><span>LICENSE</span>자격증</dt>
-													<dd>정보처리기능사<br>컴퓨터그래픽스운용기능사<br>워드프로세서 1급</dd>
-												</dl></li>
-											<li><dl>
-													<dt><span>EDITOR</span>사용프로그램</dt>
-													<dd>Visual studio Code<br>
-														GitHub, SVN<br>
-														FTP(Filezilla)
-													</dd>
-												</dl></li>
-											<li><dl>
-													<dt><span>COMPLETE</span>수료 및 수강</dt>
-													<dd>
-														HRD-Net 강의 수료<br>
-														(사)한국디지털기업협회 디지털인재개발원 수료<br>
-														패스트캠퍼스 자바스크립트 수강
-													</dd>
-												</dl></li>
-										</ul>
-									</div>
-									<div class="icon_wheel">
-										<span class="icon_wheel_center"></span>
-									</div>
-								</div>								
-								<figure class="visual_bg"></figure>
-							</div>
-						</li>
-						<li id="scene3" class="section">
-							<div class="section_wrap">
-								<div class="content">
-									<h2 class="f_white">WORK</h2>
-									<p class="h2_text f_white">List of previous projects.<span class="bullet bullet_white"></span></p>
-									<div class="work_list">
-										<dl>
-											<dt>구축 및 개편 (2020 ~)</dt>
-											<dd><a href="https://www.oround.com/" target="_blank" title="새창열림">스냅스 - 오라운드 구축</a></dd>
-											<dd><a href="https://www.bookdonga.com/main.donga" target="_blank" title="새창열림">동아출판 개편</a></dd>
-											<dd><a href="https://www.fnpricing.com/fr/pc/main" target="_blank" title="새창열림">에프앤자산평가 구축</a></dd>
-											<dd><a href="https://www.bucketmarket.co.kr/" target="_blank" title="새창열림">대명아임레디 버킷마켓 구축</a></dd>
-										</dl>
-										<dl>
-											<dt>구축 및 개편</dt>
-											<dd><a href="https://lib.gjcity.go.kr/index.do" target="_blank" title="새창열림">광주시립도서관 개편</a></dd>
-											<dd><a href="https://www.koti.re.kr/index.do" target="_blank" title="새창열림">한국교통연구원 국문·영문 메인 개편</a></dd>
-											<dd><a href="https://roft.koti.re.kr/" target="_blank" title="새창열림">한국교통연구원 화물운송시장정보센터 개편</a></dd>
-											<dd><a href="https://goodjob.kbiz.or.kr/" target="_blank" title="새창열림">중소기업중앙회 좋은일자리 강소기업 구축</a></dd>
-											<dd><a href="https://www.hscity.go.kr/hsedu/simin/User/index.jsp" target="_blank" title="새창열림">화성시 시민정보화교육 구축</a></dd>
-											<dd><a href="https://media.hcf.or.kr/index.asp" target="_blank" title="새창열림">화성시미디어센터 구축</a></dd>
-										</dl>
-										<dl>
-											<dt>웹접근성 인증마크</dt>
-											<dd><span>2018 한국교통연구원 화물운송시장정보센터</span></dd>
-											<dd><span>2017 한국교통연구원 화물운송시장정보센터</span></dd>
-											<dd><span>2015 중소기업중앙회 문화경영지원센터</span></dd>
-											<dd><span>2015 중소기업중앙회 중소기업인력개발원</span></dd>
-										</dl>
-										<!-- <dl>
-											<dt>유지보수</dt>
-											<dd><a href="https://www.ansanart.com/index.do" target="_blank" title="새창열림">안산문화재단</a></dd>
-											<dd><a href="http://museum.suwon.go.kr/" target="_blank" title="새창열림">수원시박물관사업소</a></dd>
-											<dd><a href="https://www.kpetro.or.kr/" target="_blank" title="새창열림">한국석유관리원</a></dd>
-											<dd><a href="https://www.hsuco.or.kr/" target="_blank" title="새창열림">화성도시공사</a></dd>
-											<dd><a href="https://yt.suwon.go.kr/index.asp" target="_blank" title="새창열림">수원시 영통구청</a></dd>
-											<dd><a href="https://www.giheunggu.go.kr/index.asp" target="_blank" title="새창열림">용인시 기흥구청</a></dd>
-										</dl> -->
-									</div>
-									<div class="icon_wheel wheel_white">
-										<span class="icon_wheel_center center_white"></span>
-									</div>
+											</dl>
+										</li>
+										<li>
+											<dl>
+												<dt><span>LICENSE</span>자격증</dt>
+												<dd>정보처리기능사<br>컴퓨터그래픽스운용기능사<br>워드프로세서 1급</dd>
+											</dl>
+										</li>
+										<li>
+											<dl>
+												<dt><span>EDITOR</span>사용프로그램</dt>
+												<dd>Visual studio Code<br>
+													GitHub, SVN, FTP<br>
+													Figma, Zeplin, Photoshop
+												</dd>
+											</dl>
+										</li>
+										<li>
+											<dl>
+												<dt><span>COMPLETE</span>수료 및 수강</dt>
+												<dd>
+													HRD-Net 자바스크립트 객체지향 중급 수료<br>
+													HRD-Net 프론트엔드 웹개발자를 위한 자바스크립트, 제이쿼리<br>
+													(사)한국디지털기업협회 디지털인재개발원 수료<br>
+													<!-- 패스트캠퍼스 자바스크립트 수강 -->
+												</dd>
+											</dl>
+										</li>
+									</ul>
 								</div>
-								<figure class="visual_bg"></figure>
+								<div class="icon_wheel">
+									<span class="icon_wheel_center"></span>
+								</div>
 							</div>
-						</li>
-					</ul>
-				</article>
+							<figure class="visual_bg"></figure>
+						</div>
+					</li>
+					<li id="scene3" class="section">
+						<div class="section_wrap">
+							<div class="content">
+								<h2 class="f_white">WORK</h2>
+								<p class="h2_text f_white">List of previous projects.<span
+										class="bullet bullet_white"></span></p>
+								<div class="work_list">
+									<dl>
+										<dt>구축·개편·고도화(공공, 민간)</dt>
+										<dd>
+											<span>2027 충청 유니버시아드대회(오픈 예정)</span>
+										</dd>
+										<dd>
+											<span>삼성전자 DS부문 상생협력포털 고도화</span>
+										</dd>
+										<dd>
+											<a href="https://www.gimmyoung.com/" target="_blank" title="새창열림">김영사출판</a>
+										</dd>
+										<dd>
+											<a href="https://cpa.fss.or.kr/cpa/main/main.do?menuNo=1200000"
+												target="_blank" title="새창열림">금융감독원 공인회계사시험(웹접근성 인증마크)</a>
+										</dd>
+										<dd>
+											<a href="https://www.bookdonga.com/main.donga" target="_blank"
+												title="새창열림">동아출판</a>
+										</dd>
+										<dd>
+											<a href="https://www.dopco.co.kr/" target="_blank" title="새창열림">대한송유관공사</a>
+										</dd>
+										<dd>
+											<a href="https://www.studyinkorea.go.kr/ko/main.do" target="_blank"
+												title="새창열림">국립국제교육원 스터디인 코리아 고도화</a>
+										</dd>
+										<dd><a href="https://www.fnpricing.com/fr/pc/main" target="_blank"
+												title="새창열림">에프앤자산평가</a></dd>
+										<dd><span>한국교통연구원</span></dd>
+										<dd><span>한국교통연구원 화물운송시장정보센터(웹접근성 인증마크)</span></dd>
+										<dd><span>중소기업중앙회 좋은일자리 강소기업</span></dd>
+										<dd><span>중소기업중앙회 문화경영지원센터(웹접근성 인증마크)</span></dd>
+										<dd><span>중소기업중앙회 중소기업인력개발원(웹접근성 인증마크)</span></dd>
+										<dd><span>중소기업중앙회 중소기업 수출정보포털 통합</span></dd>
+										<dd><span>중소기업중앙회 청년1+채용운동</span></dd>
+										<dd><span>스냅스 오라운드</span></dd>
+										<dd><span>대명아임레디 버킷마켓</span></dd>
+										<dd><span>숙명 유학박람회 고도화</span></dd>
+										<dd><span>중랑구 합격예측 프로그램(모바일)</span></dd>
+									</dl>
+									<dl>
+										<dt>구축 및 개편(지자체)</dt>
+										<dd>
+											<a href="https://lib.gjcity.go.kr/index.do" target="_blank"
+												title="새창열림">광주시립도서관</a>
+										</dd>
+										<dd><span>수원시 영통구청</span></dd>
+										<dd><span>용인시 기흥구청</span></dd>
+										<dd><span>수원시 평생학습관</span></dd>
+										<dd><span>수원시 칠보생태환경체험교육관</span></dd>
+										<dd><span>수원시 여성문화공간 휴</span></dd>
+										<dd><span>수원시 성문화센터</span></dd>
+										<dd><span>용인시 기흥구 주민자치센터 통합 홈페이지</span></dd>
+										<dd><span>용인시 숲체험</span></dd>
+										<dd><span>화성시 시민정보화교육</span></dd>
+										<dd><span>화성시미디어센터</span></dd>
+										<dd><span>광주시 외국어체험센터</span></dd>
+									</dl>
+									<dl>
+										<dt>유지보수(지자체·공공·민간)</dt>
+										<dd><a href="https://www.yongin.go.kr/" target="_blank" title="새창열림">용인시청</a>
+										</dd>
+										<dd><a href="https://www.giheunggu.go.kr/" target="_blank" title="새창열림">용인시
+												기흥구청</a></dd>
+										<dd><a href="https://yt.suwon.go.kr/index.asp" target="_blank" title="새창열림">수원시
+												영통구청</a></dd>
+										<dd><a href="https://www.ansanart.com/index.do" target="_blank"
+												title="새창열림">안산문화재단</a></dd>
+										<dd><a href="https://www.suwonlib.go.kr/" target="_blank" title="새창열림">수원시
+												도서관사업소</a></dd>
+										<dd><a href="https://www.kocef.org/" target="_blank" title="새창열림">한국도자재단</a>
+										</dd>
+										<dd><a href="https://www.kpetro.or.kr/index.do" target="_blank"
+												title="새창열림">한국석유관리원</a></dd>
+										<dd><a href="https://rmuseum.suwon.go.kr/" target="_blank"
+												title="새창열림">수원시박물관사업소</a></dd>
+										<dd><a href="https://www.hu.or.kr/main.do" target="_blank"
+												title="새창열림">화성도시공사</a></dd>
+										<dd><a href="https://www.occ.solventum.co.kr/fo/pc/main" target="_blank"
+												title="새창열림">3M - solventum</a></dd>
+										<dd><a href="https://m.prospecs.com/display.do?cmd=mallMain" target="_blank"
+												title="새창열림">프로스펙스</a></dd>
+									</dl>
+								</div>
+								<div class="icon_wheel wheel_white">
+									<span class="icon_wheel_center center_white"></span>
+								</div>
+							</div>
+							<figure class="visual_bg"></figure>
+						</div>
+					</li>
+				</ul>
+			</article>
 		</section>
 
 

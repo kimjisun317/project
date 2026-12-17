@@ -62,12 +62,18 @@
 
 /* portfolio_list */
 .portfolio_list {float:left; display:block; width:100%; margin:0; padding:0;}
-.portfolio_list li {display:inline; float:left; width: 32%; height:auto; margin:0; padding:0; left:0; top:0 !important;}
+.portfolio_list li {width:32%; height:auto; margin:0 2% 0 0; padding:0; text-align: left; color: #888; font-size:95%; letter-spacing: -1px;}
 .portfolio_list li:hover {opacity: 0.5;}
-.portfolio_list li:nth-child(2) {margin: 0 2%;}
 .portfolio_list li a {display:inline-block; width:100%; text-align: left; color: #888; font-size:95%; letter-spacing: -1px;}
 .portfolio_list li a img {width:100%; height:auto;}
-.portfolio_list li span {display: block; margin:20px 0px 2px 0px; font-weight:600; color: #000; font-size:115%;}
+.portfolio_list li span {display: block; text-align: left; margin:20px 0px 2px 0px; font-weight:600; color: #000; font-size:115%;}
+/* 좌우 이동버튼 (top : 하단 텍스트 높이를 뺀 이미지의 세로 중앙, left/right : 우측 인디게이터와 겹치지 않는 간격) */
+.portfolio_list .swiper-button-prev,
+.portfolio_list .swiper-button-next {top:calc(50% - 34px); width:50px; height:50px; margin-top:-25px; border-radius:50%; background:rgba(0,0,0,0.5);}
+.portfolio_list .swiper-button-prev {left:60px;}
+.portfolio_list .swiper-button-next {right:60px;}
+.portfolio_list .swiper-button-prev:after,
+.portfolio_list .swiper-button-next:after {color:#fff; font-size:18px;}
 
 
 /* profile */
@@ -89,11 +95,12 @@
 
 /* work_list */
 .work_list {display:block; width:1400px; height:auto; margin:0 auto; text-align: left;}
-.work_list dl {float:left; width:31%; height:450px; background: #fff;}
+/* 항목이 많아지면 dl 안에서 세로 스크롤 (max-height : 세로가 낮은 화면에서 하단이 잘리지 않게 제한) */
+.work_list dl {float:left; width:31%; height:450px; max-height:calc(80vh - 250px); background: #fff; overflow-x:hidden; overflow-y:auto; scrollbar-width:thin; scrollbar-color:#bbb transparent;}
 .work_list dl:nth-child(2) {margin:0 3.5%; }
-.work_list dt {width:82%; font-size:115%; font-weight:600; margin: 40px auto 0; padding-bottom:25px; border-bottom:2px solid #222; }
+.work_list dt {width:82%; font-size:115%; font-weight:600; margin:0 auto; padding:40px 0 25px; border-bottom:2px solid #222; background:#fff; position:-webkit-sticky; position:sticky; top:0; z-index:1;}
 .work_list dd {width:82%; margin:0 auto; border-bottom:1px solid #dadada;}
-.work_list dd:last-child {border-bottom:0px; }
+.work_list dd:last-child {border-bottom:0px; margin-bottom: 20px;}
 .work_list dd a {display:block; width:100%; font-size:110%; line-height:50px; letter-spacing: -1px; background: url(../gmi/work_more.gif) no-repeat right 48%;}
 .work_list dd a:hover {opacity: 0.5;}
 .work_list dd span {display:block; font-size:110%; line-height:50px; letter-spacing: -1px;}
@@ -149,6 +156,8 @@
 .content p.h2_text span.bullet {margin: 15px auto 0;}
 
 .portfolio_list {margin-bottom:30px;}
+.portfolio_list .swiper-button-prev {left:10px;}
+.portfolio_list .swiper-button-next {right:10px;}
 
 
 .profile ul {width:100%;}
@@ -160,14 +169,14 @@
 .profile dd {margin-top:10px;}
 
 
-.work_list dl {height:420px; margin-bottom:30px;}
-.work_list dt {margin:20px auto 0; padding-bottom:10px;}
+.work_list dl {height:420px; max-height:none; margin-bottom:30px;}
+.work_list dt {padding:20px 0 10px;}
 .work_list dd a,
 .work_list dd span {line-height: 20px; padding:10px 30px 10px 0;}
 }
 
 @media all and (max-width:767px){
-.work_list dl {width:100%; height:auto; padding-bottom:20px; margin:0 0 10px 0 !important;}
+.work_list dl {width:100%; height:auto; max-height:420px; padding-bottom:20px; margin:0 0 10px 0 !important;}
 .work_list dl:nth-child(3) {margin:0 0 30px 0 !important;}
 .work_list dt {width:90%;}
 .work_list dd {width:90%;}
@@ -176,9 +185,12 @@
 
 }
 @media all and (max-width:580px){
-.portfolio_list li {width:100%; margin-bottom:20px;}
-.portfolio_list li:nth-child(2) {margin: 0 0 20px 0;}
+.portfolio_list li {width:100%;}
 .portfolio_list li span {margin-top:10px;}
+.portfolio_list .swiper-button-prev,
+.portfolio_list .swiper-button-next {top:calc(50% - 29px); width:40px; height:40px; margin-top:-20px;}
+.portfolio_list .swiper-button-prev:after,
+.portfolio_list .swiper-button-next:after {font-size:14px;}
 
 
 .profile ul li:nth-child(2) {border-top:1px solid #b2b2b2;}
