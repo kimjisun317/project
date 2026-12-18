@@ -51,6 +51,7 @@
 .content p.h2_text {font-size:150%; font-weight:300; color: #bcbcbc; letter-spacing:0; margin:12px 0 80px;}
 .content p.h2_text span.bullet {display:block; width:10px; height:13px; background: url(../gmi/bullet_black.png) no-repeat left top; left:0; right:0; margin:35px auto 0;}
 .content p.h2_text span.bullet_white {background: url(../gmi/bullet_white.png) no-repeat left top !important;}
+.content p.h2_text strong {font-weight: 600; color: inherit; font-size: inherit; line-height: inherit; text-decoration: underline;}
 
 /* icon_wheel */
 .content .icon_wheel {right:0; left:0; bottom:0; margin:0 auto;}
