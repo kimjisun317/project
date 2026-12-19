@@ -102,10 +102,10 @@
 .work_list dt {width:82%; font-size:115%; font-weight:600; margin:0 auto; padding:40px 0 25px; border-bottom:2px solid #222; background:#fff; position:-webkit-sticky; position:sticky; top:0; z-index:1;}
 .work_list dd {width:82%; margin:0 auto; border-bottom:1px solid #dadada;}
 .work_list dd:last-child {border-bottom:0px; margin-bottom: 20px;}
-.work_list dd a {display:block; width:100%; font-size:110%; line-height:50px; letter-spacing: -1px; background: url(../gmi/work_more.gif) no-repeat right 48%;}
+.work_list dd a {display:block; padding: 12px 24px 12px 0; width:100%; font-size:110%; line-height:24px; letter-spacing: -1px; background: url(../gmi/work_more.gif) no-repeat right 48%;}
 .work_list dd a:hover {opacity: 0.5;}
-.work_list dd span {display:block; font-size:110%; line-height:50px; letter-spacing: -1px;}
-
+.work_list dd span {display:block; font-size:110%; line-height:24px; letter-spacing: -1px; padding: 12px 0;}
+/* .work_list dd .multi {line-height: 24px; padding: 9px 0;} */
 
 
 
@@ -123,13 +123,13 @@
 .profile ul li {width:48%;}
 .profile ul li:nth-child(1),
 .profile ul li:nth-child(3) {margin-right:2%;}
-.profile ul li dd {letter-spacing: -1px;}
+.profile ul li dd {letter-spacing: -0.6px;}
 
 .work_list {width:100%;}
 .work_list dl {width:32.33%;}
 .work_list dl:nth-child(2) {margin:0 1.5%; }
 .work_list dd a,
-.work_list dd span {font-size:105%; letter-spacing: -2px;}
+.work_list dd span {font-size:105%; letter-spacing: -1px;}
 }
 
 @media all and (max-width:1024px){

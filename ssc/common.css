@@ -5,7 +5,7 @@
 
 html,body,div,header,span,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,
 a,abbr,address,big,cite,code,del,dfn,em,font,img,ins,q,s,samp,small,strike,strong,sub,sup,tt,var,
-b,u,i,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,figure {color:#000; font-family: 'Noto Sans KR', sans-serif, '돋움', ​dotum; font-size:14px; font-weight:400; letter-spacing:-0.3px; line-height:1.571em; border:0 none; margin:0; padding:0;}
+b,u,i,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,figure {color:#000; font-family: 'Noto Sans KR', sans-serif, '돋움', ​dotum; font-size:14px; font-weight:400; letter-spacing:-0.3px; line-height:1.571em; border:0 none; margin:0; padding:0; word-break: keep-all !important;}
 
 html {box-sizing:border-box; -moz-box-sizing:border-box; -webkit-box-sizing:border-box; }
 *, *:before, *:after {box-sizing: inherit;}
